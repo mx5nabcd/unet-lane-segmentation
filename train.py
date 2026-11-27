@@ -1,4 +1,4 @@
-"""Train the course project's U-Net on paired road images and lane masks."""
+"""Train a U-Net on paired road images and lane masks."""
 
 import argparse
 import random
